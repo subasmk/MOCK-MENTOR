@@ -26,10 +26,10 @@ export default defineConfig({
   server: {
     /**
      * Dev proxy — forwards /api/* to a local Vercel dev server or any
-     * Node listener on port 3001.
+     * Node listener on port 3000.
      *
      * To test the serverless function locally, run:
-     *   npx vercel dev          (starts on port 3000 — change target below)
+     *   npx vercel dev          (starts on port 3000)
      * Or run the Vite dev server normally; requests to /api/interview will
      * 404 until you wire up a local function runner.
      *
@@ -38,7 +38,7 @@ export default defineConfig({
      */
     proxy: {
       '/api': {
-        target: 'http://localhost:3001',
+        target: 'http://localhost:3000',
         changeOrigin: true,
       },
     },
